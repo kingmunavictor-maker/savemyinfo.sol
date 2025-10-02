@@ -1,0 +1,39 @@
+// SPDX-License-Identifier: MIT
+
+pragma solidity ^0.8.19;
+
+contract savemyinfo{
+
+    string name;
+    string bio;
+    string location;
+    uint age;
+    string hobbies;
+
+    function setInfo ( string memory _name, 
+    string memory _bio, 
+    string memory _location,
+    uint _age,
+    string memory _hobbies
+    ) public {
+        name = _name;
+        bio = _bio;
+        location = _location;
+        age = _age;
+        hobbies = _hobbies;
+    }
+
+    function getInfo () public view returns (string memory, 
+    string memory,
+    string memory,
+    uint,
+    string memory) {
+        return (name,
+         bio,
+        location,
+        age,
+        hobbies);
+    }
+
+
+}
